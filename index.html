@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+        }
+        .box{
+            display: flex;
+            align-items: center; 
+            height: 40cap;
+            width: 30cap;
+            background-color: bisque;
+            margin-top: 10cap;
+            border-radius: 10%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+        <button id="onBtn">Turn on the Bulb</button>
+        <div class="bulb_img"><img src="pic_bulboff.gif" alt="" id="changeImg"></div>
+        <button id="offBtn">Turn Off Bulb</button>
+        </div>
+    </div>
+<script>
+document.getElementById('onBtn').addEventListener('click', function(e){
+    document.getElementById('changeImg').src="pic_bulbon.gif";
+})
+document.getElementById('offBtn').addEventListener('click', function(e){
+    document.getElementById('changeImg').src="pic_bulboff.gif";
+})
+</script>
+</body>
+
+</html>
